@@ -1,16 +1,25 @@
-## Hi there 👋
+### Halo, saya Raden Farel Wisnu Ardhau 👋
 
-<!--
-**RadenFarel09/RadenFarel09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Siswa SMK Jurusan TJAT (Teknik Jaringan Akses Telekomunikasi)**  
+💻 **Peminatan: Software Developer** | 📍 Sidoarjo, Indonesia  
 
-Here are some ideas to get you started:
+Saat ini saya fokus mendalami pengembangan aplikasi web (*Full-Stack Web Development*) serta integrasinya dengan infrastruktur jaringan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+- **Backend:** PHP, MySQL (Sedang mendalami Laravel)
+- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap / Tailwind CSS
+- **Networking & Tools:** Dasar Jaringan & Telekomunikasi, Git, GitHub, Laragon, VS Code
+
+---
+
+### 📌 Fokus & Target Saat Ini
+- 🔭 Membangun proyek portofolio sistem informasi berbasis **PHP & MySQL**.
+- 🌱 Mempersiapkan transisi ke framework **Laravel** menjelang PKL November 2027.
+- 🤝 Terbuka untuk kolaborasi proyek web UMKM dan aplikasi sederhana.
+
+---
+
+### 📊 Statistik GitHub
+![GitHub Stats](https://vercel.app)
