@@ -1,4 +1,4 @@
-### Halo, saya Raden Farel Wisnu Ardhau 👋
+### Halo, saya Raden Farel Wisnu Ardhanu 👋
 
 🎓 **Siswa SMK Jurusan TJAT (Teknik Jaringan Akses Telekomunikasi)**  
 💻 **Peminatan: Software Developer** | 📍 Sidoarjo, Indonesia  
